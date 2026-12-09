@@ -11,4 +11,4 @@ w = up, s= down, a= left, d= right
 
 ## Screenshots
 
-![Gameplay] (https://github.com/ClarkAbu/whale-attack-game/blob/main/Gameplay.png)
+![Gameplay] (https://raw.githubusercontent.com/ClarkAbu/whale-attack-game/refs/heads/main/Gameplay.png))
