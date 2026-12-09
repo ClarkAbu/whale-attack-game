@@ -9,6 +9,6 @@ use arrows to move directions
 or
 w = up, s= down, a= left, d= right
 
-## Screenshots
+## Gameplay Screenshot
 
-![Gameplay] [(https://raw.githubusercontent.com/ClarkAbu/whale-attack-game/refs/heads/main/Gameplay.png))](https://raw.githubusercontent.com/ClarkAbu/whale-attack-game/refs/heads/main/Gameplay.png)
+![Whale Attack Game Gameplay](https://raw.githubusercontent.com/ClarkAbu/whale-attack-game/refs/heads/main/Gameplay.png)
